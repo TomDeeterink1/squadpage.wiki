@@ -6,3 +6,7 @@ Welcome to the squadpage wiki!
 **schetsen Lesley**
 ![WhatsApp Image 2023-09-15 at 10 20 12](https://github.com/TomDeeterink1/squadpage/assets/144009665/ad4278a5-43cb-4f03-bf61-2903193aadaa)
 ![WhatsApp Image 2023-09-15 at 10 20 11](https://github.com/TomDeeterink1/squadpage/assets/144009665/1b02cadc-c6f3-4f81-95ae-dda033edecfc)
+
+
+Feedback:
+Divjes goed vervangen door sections en articles 
